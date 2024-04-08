@@ -2,7 +2,7 @@
 
 Data Scientist Freelancer
 
-🌍 A Data Scientist and Statistician with a passion for problem solving.
+🌍 A Data Scientist  with a passion for problem solving.
 
 💼 Currently working on deep-learning (PyTorch) and LLM.
 
