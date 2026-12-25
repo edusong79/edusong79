@@ -1,11 +1,22 @@
-### Olá! Eu sou Eduardo, um apaixonado Cientista de Dados em constante busca por desafios estimulantes e soluções inovadoras. Minha jornada na ciência de dados começou com a curiosidade de entender e extrair significado dos dados que nos cercam. Ao longo dos anos, desenvolvi habilidades sólidas em análise de dados, machine learning e deep learning.
+### Olá, eu sou o Eduardo 👋
 
-🔬 Minha Missão: Busco transformar dados em insights acionáveis que impulsionem o progresso e a inovação em diversas áreas, desde negócios até pesquisas acadêmicas.
+Trabalho com dados e automação para operações de atendimento: planejamento, indicadores e as ferramentas que os analistas usam no dia a dia.
 
-🚀 Minhas Habilidades: Possuo experiência prática em uma variedade de ferramentas e tecnologias, incluindo Python, SQL, TensorFlow, PyTorch e mais. Estou sempre buscando aprender e aplicar novos conceitos e técnicas para aprimorar minhas habilidades.
+**O que eu construo**
 
-💼 Meu Trabalho: Como um Cientista de Dados Freelancer, já trabalhei em uma variedade de projetos desafiadores, desde análise exploratória de dados até o desenvolvimento de modelos de machine learning de ponta. Estou sempre aberto a novas oportunidades de colaboração e projetos interessantes.
+- **Pipelines de dados em camadas** (bronze → silver → gold) com Python e DuckDB, dos exports de telefonia e das planilhas até os indicadores finais, com reprocessamento por mês e testes.
+- **Apps desktop em PySide6** para analistas: telas de ajuste e auditoria, consulta de escala e publicação de versões com atualização automática.
+- **Estatística e modelos aplicados**: previsão de volume, dimensionamento de equipe e simulação de Monte Carlo.
+- **AI Engineering**: assistentes e automações com LLMs, transcrição e análise de conversas.
 
-🌐 Conecte-se Comigo: Estou sempre aberto para conversar sobre ciência de dados, colaborações, ou apenas trocar ideias! Você pode me encontrar aqui no GitHub ou me contatar pelo meu Linkedin https://www.linkedin.com/in/datascienceedu/.
+**Stack**
 
-Vamos explorar o mundo dos dados juntos e criar um impacto positivo!
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?logo=duckdb&logoColor=black)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![PySide6](https://img.shields.io/badge/PySide6-41CD52?logo=qt&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-Claude_API-D97757?logo=anthropic&logoColor=white)
+
+**Contato**: [LinkedIn](https://www.linkedin.com/in/datascienceedu/)
